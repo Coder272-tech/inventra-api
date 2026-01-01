@@ -1,0 +1,13 @@
+[package]
+name = "inventra-api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tower-cookies = "0.5"  # for HTTP-only cookie session
+sqlx = { version = "0.7", features = ["postgres", "runtime-tokio-rustls", "macros"] }
+dotenvy = "0.15"
